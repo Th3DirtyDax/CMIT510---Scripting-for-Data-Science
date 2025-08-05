@@ -1,0 +1,709 @@
+id,stock_industry,stock_market,stock_market_cap,stock_name,stock_sector,stock_symbol
+0,Apparel,NYSE,$1.05B,"Oxford Industries, Inc.",Consumer Non-Durables,OXM
+1,Major Banks,NASDAQ,$8.55B,"East West Bancorp, Inc.",Finance,EWBC
+2,Packaged Foods,NYSE,$141.43M,Amira Nature Foods Ltd,Consumer Non-Durables,ANFI
+3,Biotechnology: Commercial Physical & Biological Resarch,NYSE,$18.8B,"Quintiles IMS Holdings, Inc.",Health Care,Q
+4,Semiconductors,NASDAQ,$64.89M,"Enphase Energy, Inc.",Technology,ENPH
+5,Air Freight/Delivery Services,NASDAQ,$1.31B,"Air Transport Services Group, Inc",Transportation,ATSG
+6,Major Banks,NASDAQ,$705.83M,Bryn Mawr Bank Corporation,Finance,BMTC
+7,Computer Software: Prepackaged Software,NASDAQ,$96.2M,Datawatch Corporation,Technology,DWCH
+8,Major Banks,NASDAQ,$179.06M,Community Bankers Trust Corporation.,Finance,ESXB
+9,Computer Software: Prepackaged Software,NASDAQ,$18.55M,"Connecture, Inc.",Technology,CNXR
+10,Major Chemicals,NYSE,$7.97B,Braskem S.A.,Basic Industries,BAK
+11,Electric Utilities: Central,NYSE,$4.51B,"IDACORP, Inc.",Public Utilities,IDA
+12,Natural Gas Distribution,NYSE,$1.45B,Noble Midstream Partners LP,Energy,NBLX
+13,Military/Government/Technical,NASDAQ,$2.62B,"Tetra Tech, Inc.",Consumer Services,TTEK
+14,Water Supply,NASDAQ,$663.37M,"Connecticut Water Service, Inc.",Public Utilities,CTWS
+15,Coal Mining,NASDAQ,$94.06M,Westmoreland Coal Company,Energy,WLB
+16,Real Estate Investment Trusts,NYSE,$7.87B,Kimco Realty Corporation,Consumer Services,KIM
+17,Investment Bankers/Brokers/Service,NYSE,$3.11B,Stifel Financial Corporation,Finance,SF
+18,EDP Services,NASDAQ,$526.59M,"VASCO Data Security International, Inc.",Technology,VDSI
+19,Investment Managers,NYSE,$11.18B,"Apollo Global Management, LLC",Finance,APO
+20,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,$53.4B,Biogen Inc.,Health Care,BIIB
+21,Computer Software: Prepackaged Software,NASDAQ,$749.12M,SecureWorks Corp.,Technology,SCWX
+22,Telecommunications Equipment,NASDAQ,$335.5M,"pdvWireless, Inc.",Public Utilities,PDVW
+23,Hotels/Resorts,NASDAQ,$531.09M,"Monarch Casino & Resort, Inc.",Consumer Services,MCRI
+24,Industrial Machinery/Components,NASDAQ,$9.66B,Garmin Ltd.,Capital Goods,GRMN
+25,Automotive Aftermarket,NASDAQ,$8.44B,The Goodyear Tire & Rubber Company,Consumer Durables,GT
+26,Major Pharmaceuticals,NASDAQ,$448.39M,"Sucampo Pharmaceuticals, Inc.",Health Care,SCMP
+27,Office Equipment/Supplies/Services,NYSE,$2.84B,Pitney Bowes Inc.,Miscellaneous,PBI
+28,EDP Services,NASDAQ,$13.37M,Sphere 3D Corp.,Technology,ANY
+29,Industrial Machinery/Components,NASDAQ,$5.5B,Zebra Technologies Corporation,Technology,ZBRA
+30,Constructiog Equipment/Trucks,NASDAQ,$234.63M,Gencor Industries Inc.,Capital Goods,GENC
+31,Medical/Dental Instruments,NYSE,$127.36B,3M Company,Health Care,MMM
+32,Marine Transportation,NYSE,$1.15B,Euronav NV,Transportation,EURN
+33,Major Pharmaceuticals,NASDAQ,$1.89B,"Loxo Oncology, Inc.",Health Care,LOXO
+34,Department/Specialty Retail Stores,NYSE,$6.72B,"Burlington Stores, Inc.",Consumer Services,BURL
+35,Radio And Television Broadcasting And Communications Equipment,NASDAQ,$7.17B,"CommScope Holding Company, Inc.",Technology,COMM
+36,Telecommunications Equipment,NYSE,$22.42B,"Level 3 Communications, Inc.",Public Utilities,LVLT
+37,Computer Communications Equipment,NYSE,$559.9M,"Silver Spring Networks, Inc.",Technology,SSNI
+38,Restaurants,NYSE,$9.97B,Aramark,Consumer Services,ARMK
+39,Paper,NYSE,$23.33B,International Paper Company,Basic Industries,IP
+40,Department/Specialty Retail Stores,NASDAQ,$83.44M,Tuesday Morning Corp.,Consumer Services,TUES
+41,"Computer Software: Programming, Data Processing",NASDAQ,$60.38B,"Baidu, Inc.",Technology,BIDU
+42,Major Banks,NASDAQ,$520.01M,Heritage Commerce Corp,Finance,HTBK
+43,Oil & Gas Production,NYSE,$1.11B,CNOOC Limited,Energy,CEO
+44,Hospital/Nursing Management,NYSE,$1.03B,"Community Health Systems, Inc.",Health Care,CYH
+45,Business Services,NASDAQ,$234.15M,FinTech Acquisition Corp. II,Finance,FNTE
+46,Engineering & Construction,NYSE,$308.89M,"Ameresco, Inc.",Basic Industries,AMRC
+47,Medical/Dental Instruments,NASDAQ,$63.59M,PAVmed Inc.,Health Care,PAVM
+48,Major Banks,NASDAQ,$300.86M,Farmers Capital Bank Corporation,Finance,FFKT
+49,Oil & Gas Production,NYSE,$7.13B,Antero Resources Corporation,Energy,AR
+50,Clothing/Shoe/Accessory Stores,NYSE,$677.94M,Genesco Inc.,Consumer Services,GCO
+51,Trucking Freight/Courier Services,NASDAQ,$58.87M,"Patriot Transportation Holding, Inc.",Transportation,PATI
+52,Engineering & Construction,NYSE,$1.33B,"Comfort Systems USA, Inc.",Capital Goods,FIX
+53,Industrial Machinery/Components,NASDAQ,$1.27B,Varex Imaging Corporation,Capital Goods,VREX
+54,Beverages (Production/Distribution),NASDAQ,$5.24M,Leading Brands Inc,Consumer Non-Durables,LBIX
+55,Finance: Consumer Services,NYSE,$17.14B,"Equifax, Inc.",Finance,EFX
+56,Major Pharmaceuticals,NASDAQ,$2B,"Portola Pharmaceuticals, Inc.",Health Care,PTLA
+57,Other Specialty Stores,NASDAQ,$21.06B,"O'Reilly Automotive, Inc.",Consumer Services,ORLY
+58,Marine Transportation,NYSE,$490.61M,"DHT Holdings, Inc.",Transportation,DHT
+59,Medical/Dental Instruments,NYSE,$9.03B,Teleflex Incorporated,Health Care,TFX
+60,Computer Software: Prepackaged Software,NASDAQ,$30.7M,"Fusion Telecommunications International, Inc.",Technology,FSNN
+61,Metal Fabrications,NYSE,$5.28B,Reliance Steel & Aluminum Co.,Basic Industries,RS
+62,Oil & Gas Production,NYSE,$2.18B,"QEP Resources, Inc.",Energy,QEP
+63,Major Pharmaceuticals,NASDAQ,$30.67B,Vertex Pharmaceuticals Incorporated,Health Care,VRTX
+64,Electric Utilities: Central,NYSE,$51.25B,Southern Company (The),Public Utilities,SO
+65,Railroads,NYSE,$22.76B,Canadian Pacific Railway Limited,Transportation,CP
+66,Major Chemicals,NYSE,$38.81B,"Praxair, Inc.",Basic Industries,PX
+67,Catalog/Specialty Distribution,NYSE,$6.96B,Vipshop Holdings Limited,Consumer Services,VIPS
+68,Marine Transportation,NYSE,$70.38M,"Global Ship Lease, Inc.",Transportation,GSL
+69,Military/Government/Technical,NYSE,$5.74B,"Orbital ATK, Inc.",Capital Goods,OA
+70,Beverages (Production/Distribution),NYSE,$193.59B,Coca-Cola Company (The),Consumer Non-Durables,KO
+71,Telecommunications Equipment,NYSE,$34.75B,China Unicom (Hong Kong) Ltd,Public Utilities,CHU
+72,Beverages (Production/Distribution),NASDAQ,$180.82M,"Celsius Holdings, Inc.",Consumer Non-Durables,CELH
+73,Telecommunications Equipment,NASDAQ,$1.04B,Gogo Inc.,Consumer Services,GOGO
+74,Semiconductors,NASDAQ,$96.06B,Broadcom Limited,Technology,AVGO
+75,Food Chains,NASDAQ,$13.64B,"Whole Foods Market, Inc.",Consumer Services,WFM
+76,Real Estate Investment Trusts,NYSE,$776.55M,Chatham Lodging Trust (REIT),Consumer Services,CLDT
+77,Hotels/Resorts,NYSE,$3.62B,Hilton Grand Vacations Inc.,Consumer Services,HGV
+78,Home Furnishings,NASDAQ,$4.39M,"Appliance Recycling Centers of America, Inc.",Consumer Services,ARCI
+79,Telecommunications Equipment,NASDAQ,$57.31M,"Remark Holdings, Inc.",Consumer Services,MARK
+80,Real Estate,NASDAQ,$1.97B,Colliers International Group Inc. ,Finance,CIGI
+81,Metal Fabrications,NASDAQ,$63.6M,"Profire Energy, Inc.",Energy,PFIE
+82,Homebuilding,NYSE,$1.62B,Meritage Corporation,Capital Goods,MTH
+83,Beverages (Production/Distribution),NASDAQ,$320.72M,"Craft Brew Alliance, Inc.",Consumer Non-Durables,BREW
+84,Marine Transportation,NYSE,$236.5M,"Safe Bulkers, Inc",Transportation,SB
+85,Computer Communications Equipment,NASDAQ,$5.57M,B.O.S. Better Online Solutions,Technology,BOSC
+86,Major Banks,NASDAQ,$163.69M,United Security Bancshares,Finance,UBFO
+87,Shoe Manufacturing,NASDAQ,$373.18M,"Iconix Brand Group, Inc.",Consumer Non-Durables,ICON
+88,Electric Utilities: Central,NYSE,$14.4B,Fortis Inc.,Public Utilities,FTS
+89,Oil & Gas Production,NYSE,$39.48M,SandRidge Mississippian Trust I,Energy,SDT
+90,Banks,NASDAQ,$62.74M,Anchor Bancorp,Finance,ANCB
+91,Steel/Iron Ore,NYSE,$17.52B,Nucor Corporation,Basic Industries,NUE
+92,Computer Software: Prepackaged Software,NASDAQ,$1.65B,Coupa Software Incorporated,Technology,COUP
+93,Real Estate Investment Trusts,NYSE,$776.55M,Chatham Lodging Trust (REIT),Consumer Services,CLDT
+94,Clothing/Shoe/Accessory Stores,NYSE,$288.73M,"Tilly's, Inc.",Consumer Services,TLYS
+95,Hospital/Nursing Management,NYSE,$1.83B,Tenet Healthcare Corporation,Health Care,THC
+96,Marine Transportation,NYSE,$263.57M,Ardmore Shipping Corporation,Transportation,ASC
+97,Industrial Machinery/Components,NYSE,$8.05B,"Lennox International, Inc.",Capital Goods,LII
+98,Major Banks,NASDAQ,$555.38M,"Republic First Bancorp, Inc.",Finance,FRBK
+99,Telecommunications Equipment,NASDAQ,$1.11B,Iridium Communications Inc,Consumer Durables,IRDM
+100,Business Services,NYSE,$13.32B,"FleetCor Technologies, Inc.",Miscellaneous,FLT
+101,Fluid Controls,NYSE,$175.48M,Ampco-Pittsburgh Corporation,Capital Goods,AP
+102,Major Banks,NASDAQ,$2.16B,"Eagle Bancorp, Inc.",Finance,EGBN
+103,Beverages (Production/Distribution),NYSE,$17.14B,"Dr Pepper Snapple Group, Inc",Consumer Non-Durables,DPS
+104,Finance: Consumer Services,NYSE,$23.39B,Moody's Corporation,Finance,MCO
+105,Oil & Gas Production,NYSE,$661.71M,Eclipse Resources Corporation,Energy,ECR
+106,Movies/Entertainment,NYSE,$4.82B,Cinemark Holdings Inc,Consumer Services,CNK
+107,Major Banks,NASDAQ,$85.86M,Mackinac Financial Corporation,Finance,MFNC
+108,Other Consumer Services,NYSE,$758.66M,"Donnelley Financial Solutions, Inc.",Consumer Services,DFIN
+109,Specialty Foods,NASDAQ,$130.25M,Bridgford Foods Corporation,Consumer Non-Durables,BRID
+110,Precious Metals,NASDAQ,$8.55B,Randgold Resources Limited,Basic Industries,GOLD
+111,Computer Manufacturing,NASDAQ,$1.21B,"Super Micro Computer, Inc.",Technology,SMCI
+112,"Computer Software: Programming, Data Processing",NASDAQ,$788.51M,GDS Holdings Limited,Technology,GDS
+113,Banks,NASDAQ,$235.72M,"Southern Missouri Bancorp, Inc.",Finance,SMBC
+114,Electric Utilities: Central,NYSE,$32.02B,"Dominion Energy, Inc.",Public Utilities,DCUC
+115,Diversified Commercial Services,NASDAQ,$125.85M,General Finance Corporation,Technology,GFN
+116,Real Estate,NYSE,$536.92M,Ellington Financial LLC,Finance,EFC
+117,Electronic Components,NASDAQ,$75.94M,"Richardson Electronics, Ltd.",Consumer Non-Durables,RELL
+118,Major Banks,NASDAQ,$452.26M,Independent Bank Corporation,Finance,IBCP
+119,Computer Software: Prepackaged Software,NASDAQ,$739.26M,"Rapid7, Inc.",Technology,RPD
+120,Property-Casualty Insurers,NASDAQ,$264.56M,Tiptree Inc.,Finance,TIPT
+121,Other Consumer Services,NASDAQ,$505.61M,"FTD Companies, Inc.",Consumer Services,FTD
+122,Real Estate Investment Trusts,NYSE,$50.03B,"Simon Property Group, Inc.",Consumer Services,SPG
+123,Real Estate Investment Trusts,NYSE,$2.9B,"Retail Properties of America, Inc.",Consumer Services,RPAI
+124,Banks,NASDAQ,$324.79M,PCSB Financial Corporation,Finance,PCSB
+125,Computer Software: Prepackaged Software,NASDAQ,$19.07M,"Medical Transcription Billing, Corp.",Technology,MTBC
+126,Oilfield Services/Equipment,NYSE,$1.59B,"Superior Energy Services, Inc.",Energy,SPN
+127,Clothing/Shoe/Accessory Stores,NASDAQ,$82.39M,"Stein Mart, Inc.",Consumer Services,SMRT
+128,Catalog/Specialty Distribution,NASDAQ,$4.8B,Liberty Interactive Corporation,Consumer Services,LVNTB
+129,Metal Fabrications,NYSE,$1.21B,"NCI Building Systems, Inc.",Capital Goods,NCS
+130,Biotechnology: Laboratory Analytical Instruments,NYSE,$15.17B,"Mettler-Toledo International, Inc.",Capital Goods,MTD
+131,Home Furnishings,NYSE,$17.98B,"Mohawk Industries, Inc.",Consumer Durables,MHK
+132,Real Estate Investment Trusts,NASDAQ,$85.97M,"Wheeler Real Estate Investment Trust, Inc.",Consumer Services,WHLR
+133,Major Pharmaceuticals,NASDAQ,$50.52M,Regulus Therapeutics Inc.,Health Care,RGLS
+134,Home Furnishings,NASDAQ,$629.83M,"Kimball International, Inc.",Consumer Durables,KBAL
+135,Property-Casualty Insurers,NASDAQ,$13.15M,Till Capital Ltd.,Finance,TIL
+136,Medical/Dental Instruments,NASDAQ,$9.01M,TearLab Corporation,Health Care,TEAR
+137,RETAIL: Building Materials,NASDAQ,$12.84B,Fastenal Company,Consumer Services,FAST
+138,Electric Utilities: Central,NYSE,$5.13B,Centrais Electricas Brasileiras S.A.- Eletrobras,Public Utilities,EBR
+139,Major Pharmaceuticals,NASDAQ,$186.89M,UroGen Pharma Ltd.,Health Care,URGN
+140,Major Pharmaceuticals,NASDAQ,$125.47M,Cardiome Pharma Corporation,Health Care,CRME
+141,Major Banks,NASDAQ,$1.27B,1st Source Corporation,Finance,SRCE
+142,Semiconductors,NASDAQ,$221.54M,"Sigma Designs, Inc.",Technology,SIGM
+143,Property-Casualty Insurers,NYSE,$19.25B,"Hartford Financial Services Group, Inc. (The)",Finance,HIG
+144,Railroads,NASDAQ,$695.42M,"American Railcar Industries, Inc.",Capital Goods,ARII
+145,Containers/Packaging,NYSE,$1.13B,"Advanced Drainage Systems, Inc.",Capital Goods,WMS
+146,Oil & Gas Production,NYSE,$920.02M,Noble Corporation,Energy,NE
+147,Major Pharmaceuticals,NASDAQ,$766.44M,NeuroDerm Ltd.,Health Care,NDRM
+148,Oil & Gas Production,NYSE,$967.2M,Unit Corporation,Energy,UNT
+149,Major Banks,NASDAQ,$658.05M,CU Bancorp (CA),Finance,CUNB
+150,Computer Software: Prepackaged Software,NYSE,$6.01B,"Black Knight Financial Services, Inc.",Technology,BKFS
+151,Packaged Foods,NYSE,$5.25B,"Post Holdings, Inc.",Consumer Non-Durables,POST
+152,Electrical Products,NASDAQ,$27.63M,"SigmaTron International, Inc.",Technology,SGMA
+153,Major Pharmaceuticals,NYSE,$240.93M,Zymeworks Inc.,Health Care,ZYME
+154,Metal Fabrications,NASDAQ,$87.9M,American Superconductor Corporation,Consumer Durables,AMSC
+155,Diversified Commercial Services,NASDAQ,$142.71M,"PRGX Global, Inc.",Consumer Services,PRGX
+156,Major Pharmaceuticals,NASDAQ,$234.19M,"Chimerix, Inc.",Health Care,CMRX
+157,Other Consumer Services,NASDAQ,$1.64B,"Shutterfly, Inc.",Miscellaneous,SFLY
+158,Other Specialty Stores,NASDAQ,$523.31M,Winmark Corporation,Consumer Services,WINA
+159,Other Pharmaceuticals,NYSE,$6.7B,Herbalife LTD.,Health Care,HLF
+160,Investment Managers,NYSE,$637.26M,Pzena Investment Management Inc,Finance,PZN
+161,Auto Manufacturing,NASDAQ,$22.91B,PACCAR Inc.,Capital Goods,PCAR
+162,Consumer Electronics/Appliances,NASDAQ,$2.64B,iRobot Corporation,Consumer Durables,IRBT
+163,Telecommunications Equipment,NYSE,$220.68B,China Mobile (Hong Kong) Ltd.,Public Utilities,CHL
+164,Major Pharmaceuticals,NASDAQ,$835.65M,"BeyondSpring, Inc.",Health Care,BYSI
+165,Business Services,NYSE,$128.99M,"DHI Group, Inc.",Miscellaneous,DHX
+166,RETAIL: Building Materials,NASDAQ,$177.28M,"Huttig Building Products, Inc.",Consumer Services,HBP
+167,Industrial Specialties,NASDAQ,$243.62M,"Shiloh Industries, Inc.",Capital Goods,SHLO
+168,Professional Services,NYSE,$1.6B,"Insperity, Inc.",Technology,NSP
+169,Finance: Consumer Services,NYSE,$1.5B,"Walker & Dunlop, Inc.",Finance,WD
+170,Catalog/Specialty Distribution,NASDAQ,$1.49B,NutriSystem Inc,Consumer Services,NTRI
+171,Medical/Dental Instruments,NASDAQ,$21.56M,"Pro-Dex, Inc.",Health Care,PDEX
+172,Recreational Products/Toys,NYSE,$1.14B,Callaway Golf Company,Consumer Non-Durables,ELY
+173,Mining & Quarrying of Nonmetallic Minerals (No Fuels),NYSE,$2.75B,"U.S. Silica Holdings, Inc.",Basic Industries,SLCA
+174,Precious Metals,NYSE,$8.45B,Wheaton Precious Metals Corp.,Basic Industries,WPM
+175,EDP Services,NASDAQ,$8.14B,"Jack Henry & Associates, Inc.",Technology,JKHY
+176,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,$20.87M,"Aviragen Therapeutics, Inc.",Health Care,AVIR
+177,Business Services,NASDAQ,$461.58M,Boulevard Acquisition Corp. II,Finance,BLVD
+178,Major Pharmaceuticals,NASDAQ,$1.04M,PLx Pharma Inc.,Health Care,PLXP
+179,Major Banks,NASDAQ,$126.61M,"Auburn National Bancorporation, Inc.",Finance,AUBN
+180,Real Estate Investment Trusts,NYSE,$9.04B,Iron Mountain Incorporated,Consumer Services,IRM
+181,Department/Specialty Retail Stores,NYSE,$6.98B,Macy's Inc,Consumer Services,M
+182,EDP Services,NYSE,$5.07B,Autohome Inc.,Technology,ATHM
+183,Food Distributors,NYSE,$864.67M,SuperValu Inc.,Consumer Non-Durables,SVU
+184,Major Pharmaceuticals,NYSE,$30.7B,Zoetis Inc.,Health Care,ZTS
+185,Telecommunications Equipment,NASDAQ,$864.84M,"Windstream Holdings, Inc.",Public Utilities,WIN
+186,Real Estate Investment Trusts,NYSE,$497.06M,"Preferred Apartment Communities, Inc.",Consumer Services,APTS
+187,Electronic Components,NASDAQ,$110.38M,TESSCO Technologies Incorporated,Consumer Non-Durables,TESS
+188,Major Chemicals,NYSE,$782.98M,OCI Partners LP,Basic Industries,OCIP
+189,Other Consumer Services,NYSE,$315.27M,China Online Education Group,Consumer Services,COE
+190,Semiconductors,NYSE,$5.28B,Semiconductor  Manufacturing International Corporation,Technology,SMI
+191,Oil & Gas Production,NYSE,$3.37B,Transocean Ltd.,Energy,RIG
+192,Industrial Machinery/Components,NYSE,$12.91B,Dover Corporation,Technology,DOV
+193,Major Banks,NASDAQ,$1.79B,Independent Bank Corp.,Finance,INDB
+194,Oil & Gas Production,NYSE,$112.2M,Chesapeake Granite Wash Trust,Energy,CHKR
+195,Specialty Insurers,NYSE,$41.27B,"Marsh & McLennan Companies, Inc.",Finance,MMC
+196,Major Banks,NASDAQ,$202.44M,Investar Holding Corporation,Finance,ISTR
+197,Computer Software: Prepackaged Software,NASDAQ,$1.08B,"AppFolio, Inc.",Technology,APPF
+198,Real Estate Investment Trusts,NYSE,$109.52M,BRT Apartments Corp.,Consumer Services,BRT
+199,Farming/Seeds/Milling,NASDAQ,$310.86M,Limoneira Co,Consumer Non-Durables,LMNR
+200,Major Pharmaceuticals,NASDAQ,$29.15M,"Marinus Pharmaceuticals, Inc.",Health Care,MRNS
+201,Major Pharmaceuticals,NASDAQ,$2.78B,Hutchison China MediTech Limited,Health Care,HCM
+202,Investment Bankers/Brokers/Service,NYSE,$38.23B,Intercontinental Exchange Inc.,Finance,ICE
+203,RETAIL: Building Materials,NYSE,$707.33M,"Lumber Liquidators Holdings, Inc",Consumer Services,LL
+204,Major Banks,NYSE,$21.39B,Shinhan Financial Group Co Ltd,Finance,SHG
+205,Building Products,NYSE,$442.3M,"Vivint Solar, Inc.",Capital Goods,VSLR
+206,Natural Gas Distribution,NYSE,$3.98B,Antero Midstream GP LP,Public Utilities,AMGP
+207,Computer Software: Prepackaged Software,NASDAQ,$1.67B,CyberArk Software Ltd.,Technology,CYBR
+208,Major Chemicals,NYSE,$4.68B,Hexcel Corporation,Basic Industries,HXL
+209,Business Services,NASDAQ,$30.65M,"Onvia, Inc.",Miscellaneous,ONVI
+210,Mining & Quarrying of Nonmetallic Minerals (No Fuels),NYSE,$2.75B,"U.S. Silica Holdings, Inc.",Basic Industries,SLCA
+211,Major Pharmaceuticals,NASDAQ,$230.28M,"Corvus Pharmaceuticals, Inc.",Health Care,CRVS
+212,Major Pharmaceuticals,NASDAQ,$592.24M,"Depomed, Inc.",Health Care,DEPO
+213,EDP Services,NASDAQ,$233.93M,"Park City Group, Inc.",Technology,PCYG
+214,Medical/Nursing Services,NASDAQ,$980.68M,"iKang Healthcare Group, Inc.",Health Care,KANG
+215,Major Banks,NASDAQ,$256.68M,MutualFirst Financial Inc.,Finance,MFSF
+216,Real Estate,NYSE,$973.21M,"Marcus & Millichap, Inc.",Finance,MMI
+217,Major Pharmaceuticals,NASDAQ,$111.6M,Cumberland Pharmaceuticals Inc.,Health Care,CPIX
+218,Major Banks,NASDAQ,$970.14M,"Sandy Spring Bancorp, Inc.",Finance,SASR
+219,Major Banks,NYSE,$580.22M,Citigroup Inc.,Finance,BLW
+220,Major Banks,NASDAQ,$167.21M,C&F Financial Corporation,Finance,CFFI
+221,Real Estate Investment Trusts,NYSE,$7.87B,Kimco Realty Corporation,Consumer Services,KIM
+222,Power Generation,NASDAQ,$44.74M,VivoPower International PLC,Public Utilities,VVPR
+223,Major Banks,NASDAQ,$750.07M,"Great Southern Bancorp, Inc.",Finance,GSBC
+224,Medical Specialities,NASDAQ,$72.13M,"Cancer Genetics, Inc.",Health Care,CGIX
+225,Major Chemicals,NYSE,$89.35M,BioAmber Inc.,Basic Industries,BIOA
+226,Metal Fabrications,NASDAQ,$68.47M,"Broadwind Energy, Inc.",Capital Goods,BWEN
+227,Medical Specialities,NYSE,$50.34B,"Anthem, Inc.",Health Care,ANTM
+228,Business Services,NASDAQ,$59.69M,"GRAVITY Co., Ltd.",Miscellaneous,GRVY
+229,Oil & Gas Production,NYSE,$301.17M,Seadrill Partners LLC,Energy,SDLP
+230,Major Banks,NASDAQ,$4.19B,"United Bankshares, Inc.",Finance,UBSI
+231,Semiconductors,NASDAQ,$46.33B,"Applied Materials, Inc.",Technology,AMAT
+232,Real Estate Investment Trusts,NYSE,$313.01M,"Ashford Hospitality Prime, Inc.",Consumer Services,AHP
+233,Water Supply,NASDAQ,$694.28M,Aegion Corp,Basic Industries,AEGN
+234,Investment Managers,NYSE,$1.07B,Och-Ziff Capital Management Group LLC,Finance,OZM
+235,Real Estate Investment Trusts,NYSE,$313.01M,"Ashford Hospitality Prime, Inc.",Consumer Services,AHP
+236,Oil & Gas Production,NASDAQ,$99.51M,Zion Oil & Gas Inc,Energy,ZN
+237,Major Chemicals,NASDAQ,$262.25M,"Pacific Ethanol, Inc.",Basic Industries,PEIX
+238,Real Estate Investment Trusts,NYSE,$3.65B,Chimera Investment Corporation,Consumer Services,CIM
+239,Major Pharmaceuticals,NASDAQ,$2.88B,Puma Biotechnology Inc,Health Care,PBYI
+240,Investment Bankers/Brokers/Service,NASDAQ,$4.59B,"Euronet Worldwide, Inc.",Finance,EEFT
+241,Semiconductors,NYSE,$382.11M,NeoPhotonics Corporation,Technology,NPTN
+242,Semiconductors,NASDAQ,$18.8B,"Skyworks Solutions, Inc.",Technology,SWKS
+243,Biotechnology: Laboratory Analytical Instruments,NYSE,$14.74B,Waters Corporation,Capital Goods,WAT
+244,Major Banks,NASDAQ,$321.8M,Macatawa Bank Corporation,Finance,MCBC
+245,Major Banks,NASDAQ,$482.16M,"Atlantic Capital Bancshares, Inc.",Finance,ACBI
+246,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,$47.71M,"Titan Pharmaceuticals, Inc.",Health Care,TTNP
+247,Major Pharmaceuticals,NASDAQ,$1.04B,Omeros Corporation,Health Care,OMER
+248,Automotive Aftermarket,NYSE,$3.68B,"CST Brands, Inc.",Consumer Durables,CST
+249,Computer Software: Prepackaged Software,NASDAQ,$7.7B,"Take-Two Interactive Software, Inc.",Technology,TTWO
+250,Major Pharmaceuticals,NASDAQ,$7.05M,Bioblast Pharma Ltd.,Health Care,ORPN
+251,Major Banks,NASDAQ,$229.8M,M B T Financial Corp,Finance,MBTF
+252,Medical Specialities,NYSE,$13.93B,"Anthem, Inc.",Health Care,ANTX
+253,Marine Transportation,NYSE,$517.44M,Dynagas LNG Partners LP,Consumer Services,DLNG
+254,Steel/Iron Ore,NYSE,$1.89B,AK Steel Holding Corporation,Basic Industries,AKS
+255,Business Services,NASDAQ,$27.17B,"Ctrip.com International, Ltd.",Miscellaneous,CTRP
+256,Oil & Gas Production,NYSE,$1.11B,CNOOC Limited,Energy,CEO
+257,Telecommunications Equipment,NASDAQ,$59.33M,Inseego Corp.,Consumer Durables,INSG
+258,Multi-Sector Companies,NASDAQ,$32.7M,Research Frontiers Incorporated,Miscellaneous,REFR
+259,Investment Bankers/Brokers/Service,NYSE,$38.23B,Intercontinental Exchange Inc.,Finance,ICE
+260,Consumer Electronics/Video Chains,NYSE,$16.97B,"Best Buy Co., Inc.",Consumer Services,BBY
+261,Major Pharmaceuticals,NASDAQ,$288.75M,"Corbus Pharmaceuticals Holdings, Inc.",Health Care,CRBP
+262,Building Products,NYSE,$1.47B,AZZ Inc.,Consumer Durables,AZZ
+263,Major Pharmaceuticals,NASDAQ,$184.11M,Immune Design Corp.,Health Care,IMDZ
+264,Industrial Machinery/Components,NASDAQ,$190.88M,Eastern Company (The),Capital Goods,EML
+265,Real Estate,NASDAQ,$457.29M,"FRP Holdings, Inc.",Finance,FRPH
+266,"Computer Software: Programming, Data Processing",NYSE,$275.01M,"The Rubicon Project, Inc.",Technology,RUBI
+267,Computer Software: Prepackaged Software,NASDAQ,$42.01M,eGain Corporation,Technology,EGAN
+268,Industrial Machinery/Components,NASDAQ,$25.63M,"CBAK Energy Technology, Inc.",Miscellaneous,CBAK
+269,Major Pharmaceuticals,NASDAQ,$197.85M,"Clearside Biomedical, Inc.",Health Care,CLSD
+270,Accident &Health Insurance,NYSE,$403.79M,Triple-S Management Corporation,Finance,GTS
+271,Savings Institutions,NASDAQ,$103.8M,"First Capital, Inc.",Finance,FCAP
+272,Metal Fabrications,NASDAQ,$87.9M,American Superconductor Corporation,Consumer Durables,AMSC
+273,Air Freight/Delivery Services,NYSE,$36.46B,Southwest Airlines Company,Transportation,LUV
+274,Real Estate Investment Trusts,NYSE,$5.84B,American Homes 4 Rent,Consumer Services,AMH
+275,Building Materials,NYSE,$30.09B,CRH PLC,Capital Goods,CRH
+276,Major Pharmaceuticals,NYSE,$79.09B,Allergan plc.,Health Care,AGN
+277,Agricultural Chemicals,NASDAQ,$32.29M,"Marrone Bio Innovations, Inc.",Basic Industries,MBII
+278,Property-Casualty Insurers,NYSE,$2.5B,RLI Corp.,Finance,RLI
+279,Military/Government/Technical,NASDAQ,$31.21M,ENGlobal Corporation,Consumer Services,ENG
+280,Oil & Gas Production,NYSE,$2.33B,Nabors Industries Ltd.,Energy,NBR
+281,Precious Metals,NYSE,$8.45B,Wheaton Precious Metals Corp.,Basic Industries,WPM
+282,Farming/Seeds/Milling,NASDAQ,$497.62M,CHS Inc,Consumer Services,CHSCN
+283,Major Banks,NASDAQ,$353.91M,"Bear State Financial, Inc.",Finance,BSF
+284,EDP Services,NASDAQ,$384.84M,"Sonus Networks, Inc.",Technology,SONS
+285,Engineering & Construction,NASDAQ,$231.47M,Matrix Service Company,Basic Industries,MTRX
+286,Food Distributors,NYSE,$29.1B,Sysco Corporation,Consumer Non-Durables,SYY
+287,Coal Mining,NYSE,$4.11M,"Westmoreland Resource Partners, LP",Energy,WMLP
+288,Apparel,NASDAQ,$288.6M,Perry Ellis International Inc.,Consumer Non-Durables,PERY
+289,Electronic Components,NASDAQ,$36.15M,RADA Electronic Industries Ltd.,Consumer Non-Durables,RADA
+290,Major Banks,NASDAQ,$27.34M,BancFirst Corporation,Finance,BANFP
+291,Medical/Dental Instruments,NYSE,$5.22B,Hill-Rom Holdings Inc,Health Care,HRC
+292,Marine Transportation,NYSE,$390.56M,Diana Shipping inc.,Transportation,DSX
+293,Hospital/Nursing Management,NYSE,$30.33B,Fresenius Medical Care Corporation,Health Care,FMS
+294,Semiconductors,NASDAQ,$3.74B,"First Solar, Inc.",Technology,FSLR
+295,Major Banks,NASDAQ,$386.51M,"Equity Bancshares, Inc.",Finance,EQBK
+296,Oil & Gas Production,NYSE,$636.41M,"SandRidge Energy, Inc.",Energy,SD
+297,Medical Specialities,NASDAQ,$16.16M,"OpGen, Inc.",Health Care,OPGN
+298,Electric Utilities: Central,NASDAQ,$871.78M,"TerraForm Global, Inc.",Public Utilities,GLBL
+299,Major Pharmaceuticals,NYSE,$240.93M,Zymeworks Inc.,Health Care,ZYME
+300,Computer Software: Prepackaged Software,NASDAQ,$2.11B,"2U, Inc.",Technology,TWOU
+301,Property-Casualty Insurers,NYSE,$462.86M,"HCI Group, Inc.",Finance,HCI
+302,Industrial Machinery/Components,NASDAQ,$1.59B,Orbotech Ltd.,Capital Goods,ORBK
+303,Major Pharmaceuticals,NASDAQ,$18.33M,"Cyclacel Pharmaceuticals, Inc.",Health Care,CYCC
+304,Natural Gas Distribution,NYSE,$3.77B,"TC PipeLines, LP",Public Utilities,TCP
+305,Electrical Products,NASDAQ,$7.64M,Giga-tronics Incorporated,Capital Goods,GIGA
+306,Major Banks,NYSE,$18.42B,"Citizens Financial Group, Inc.",Finance,CFG
+307,Real Estate Investment Trusts,NYSE,$209.48M,RAIT Financial Trust,Consumer Services,RAS
+308,Packaged Foods,NYSE,$16.68B,Campbell Soup Company,Consumer Non-Durables,CPB
+309,Computer Software: Prepackaged Software,NASDAQ,$2.09B,"Cornerstone OnDemand, Inc.",Technology,CSOD
+310,Industrial Specialties,NASDAQ,$10.9M,"Industrial Services of America, Inc.",Consumer Durables,IDSA
+311,Industrial Machinery/Components,NYSE,$2.89B,John Bean Technologies Corporation,Technology,JBT
+312,Homebuilding,NYSE,$9.9B,"Fortune Brands Home & Security, Inc.",Basic Industries,FBHS
+313,Oil & Gas Production,NYSE,$47.27B,Occidental Petroleum Corporation,Energy,OXY
+314,Major Pharmaceuticals,NYSE,$1.87B,Cambrex Corporation,Health Care,CBM
+315,Oil & Gas Production,NYSE,$52.67M,Vaalco Energy Inc,Energy,EGY
+316,Industrial Machinery/Components,NYSE,$2.44B,Rexnord Corporation,Technology,RXN
+317,Real Estate Investment Trusts,NYSE,$3.27B,OUTFRONT Media Inc.,Consumer Services,OUT
+318,Real Estate Investment Trusts,NYSE,$9.89B,Extra Space Storage Inc,Consumer Services,EXR
+319,Business Services,NASDAQ,$596.2M,Conyers Park Acquisition Corp.,Finance,CPAA
+320,Industrial Specialties,NASDAQ,$652.54M,"Omega Flex, Inc.",Capital Goods,OFLX
+321,Movies/Entertainment,NYSE,$3.36B,Regal Entertainment Group,Consumer Services,RGC
+322,Hotels/Resorts,NASDAQ,$104.11M,"Town Sports International Holdings, Inc.",Consumer Services,CLUB
+323,Property-Casualty Insurers,NASDAQ,$3.84B,Enstar Group Limited,Finance,ESGR
+324,Major Banks,NASDAQ,$1.25B,"Heartland Financial USA, Inc.",Finance,HTLF
+325,Real Estate Investment Trusts,NYSE,$229.43M,Clipper Realty Inc.,Consumer Services,CLPR
+326,Major Pharmaceuticals,NASDAQ,$21.44M,Benitec Biopharma Limited,Health Care,BNTC
+327,Investment Managers,NYSE,$2.25B,AllianceBernstein Holding L.P.,Finance,AB
+328,Precious Metals,NYSE,$40.61B,VALE S.A.,Basic Industries,VALE
+329,Industrial Machinery/Components,NYSE,$3.27B,Kennametal Inc.,Capital Goods,KMT
+330,Medical/Dental Instruments,NASDAQ,$385M,"Endologix, Inc.",Health Care,ELGX
+331,Transportation Services,NASDAQ,$22.07B,"Expedia, Inc.",Consumer Services,EXPE
+332,Precious Metals,NYSE,$17.51B,Newmont Mining Corporation,Basic Industries,NEM
+333,Banks,NASDAQ,$83.53M,"Wolverine Bancorp, Inc.",Finance,WBKC
+334,Real Estate Investment Trusts,NYSE,$313.01M,"Ashford Hospitality Prime, Inc.",Consumer Services,AHP
+335,Major Banks,NASDAQ,$1.96B,"ServisFirst Bancshares, Inc.",Finance,SFBS
+336,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,$91.32M,Applied Genetic Technologies Corporation,Health Care,AGTC
+337,Computer Software: Prepackaged Software,NASDAQ,$1.87B,The Descartes Systems Group Inc.,Technology,DSGX
+338,Medical/Dental Instruments,NASDAQ,$587.52M,"AngioDynamics, Inc.",Health Care,ANGO
+339,Containers/Packaging,NYSE,$7.58B,Avery Dennison Corporation,Consumer Durables,AVY
+340,Restaurants,NASDAQ,$414.14M,"Chuy's Holdings, Inc.",Consumer Services,CHUY
+341,Major Banks,NASDAQ,$8.73B,Zions Bancorporation,Finance,ZION
+342,Real Estate Investment Trusts,NYSE,$3.06B,Brandywine Realty Trust,Consumer Services,BDN
+343,Metal Fabrications,NYSE,$5.53B,Alcoa Corporation,Capital Goods,AA
+344,Telecommunications Equipment,NASDAQ,$631.55M,"Boingo Wireless, Inc.",Consumer Services,WIFI
+345,Oil & Gas Production,NYSE,$618.24M,Sanchez Energy Corporation,Energy,SN
+346,Computer Software: Prepackaged Software,NASDAQ,$18.26B,Check Point Software Technologies Ltd.,Technology,CHKP
+347,Property-Casualty Insurers,NYSE,$5.38B,Old Republic International Corporation,Finance,ORI
+348,Real Estate Investment Trusts,NYSE,$1.98B,"LTC Properties, Inc.",Consumer Services,LTC
+349,Computer Software: Prepackaged Software,NASDAQ,$654.41M,"Apptio, Inc.",Technology,APTI
+350,Oil & Gas Production,NYSE,$113.85M,Enduro Royalty Trust,Energy,NDRO
+351,Forest Products,NYSE,$3.49B,Louisiana-Pacific Corporation,Basic Industries,LPX
+352,Ordnance And Accessories,NYSE,$1.35B,Vista Outdoor Inc.,Capital Goods,VSTO
+353,Containers/Packaging,NYSE,$4.08B,Graphic Packaging Holding Company,Consumer Durables,GPK
+354,Specialty Insurers,NYSE,$41.27B,"Marsh & McLennan Companies, Inc.",Finance,MMC
+355,EDP Services,NASDAQ,$527.78M,"PDF Solutions, Inc.",Technology,PDFS
+356,Medical Specialities,NYSE,$7.77B,"WellCare Health Plans, Inc.",Health Care,WCG
+357,Savings Institutions,NASDAQ,$47.65M,Wayne Savings Bancshares Inc.,Finance,WAYN
+358,Packaged Foods,NYSE,$10.8B,Bunge Limited,Consumer Non-Durables,BG
+359,Clothing/Shoe/Accessory Stores,NYSE,$458.45M,Cato Corporation (The),Consumer Services,CATO
+360,Telecommunications Equipment,NASDAQ,$1.85B,"Cogent Communications Holdings, Inc.",Consumer Services,CCOI
+361,Packaged Foods,NYSE,$8.52B,Ingredion Incorporated,Consumer Non-Durables,INGR
+362,Medical Specialities,NYSE,$487.74M,"Enzo Biochem, Inc.",Health Care,ENZ
+363,Major Pharmaceuticals,NASDAQ,$13.99M,Kitov Pharmaceuticals Holdings Ltd.,Health Care,KTOV
+364,Electrical Products,NYSE,$177.98M,Sparton Corporation,Technology,SPA
+365,Precious Metals,NYSE,$2.81B,Gold Fields Limited,Basic Industries,GFI
+366,Packaged Foods,NYSE,$16.68B,Campbell Soup Company,Consumer Non-Durables,CPB
+367,Electric Utilities: Central,NYSE,$32.02B,"Dominion Energy, Inc.",Public Utilities,DCUC
+368,Real Estate Investment Trusts,NYSE,$7.87B,Kimco Realty Corporation,Consumer Services,KIM
+369,Real Estate Investment Trusts,NYSE,$5.87B,National Retail Properties,Consumer Services,NNN
+370,Industrial Machinery/Components,NASDAQ,$6.78B,Nordson Corporation,Capital Goods,NDSN
+371,Radio And Television Broadcasting And Communications Equipment,NASDAQ,$940.61M,"Sierra Wireless, Inc.",Technology,SWIR
+372,Natural Gas Distribution,NYSE,$8.39B,"Western Gas Partners, LP",Public Utilities,WES
+373,Apparel,NASDAQ,$15.82M,Naked Brand Group Inc.,Consumer Non-Durables,NAKD
+374,Hotels/Resorts,NASDAQ,$39.59B,Marriott International,Consumer Services,MAR
+375,Finance: Consumer Services,NASDAQ,$101.59M,"Consumer Portfolio Services, Inc.",Finance,CPSS
+376,Books,NASDAQ,$1.63B,Houghton Mifflin Harcourt Company,Consumer Services,HMHC
+377,Banks,NASDAQ,$139.32M,"FS Bancorp, Inc.",Finance,FSBW
+378,Real Estate Investment Trusts,NYSE,$758.33M,Investors Real Estate Trust,Consumer Services,IRET
+379,Environmental Services,NYSE,$2.1B,"Advanced Disposal Services, Inc.",Public Utilities,ADSW
+380,Major Banks,NYSE,$70.91B,Bank of Nova Scotia (The),Finance,BNS
+381,Natural Gas Distribution,NYSE,$1.01B,"USA Compression Partners, LP",Public Utilities,USAC
+382,Advertising,NASDAQ,$249.26M,"Cogint, Inc.",Consumer Services,COGT
+383,Investment Bankers/Brokers/Service,NASDAQ,$556.9M,"Net 1 UEPS Technologies, Inc.",Finance,UEPS
+384,Air Freight/Delivery Services,NYSE,$4.74B,"Copa Holdings, S.A.",Transportation,CPA
+385,Major Pharmaceuticals,NASDAQ,$356.04M,"Minerva Neurosciences, Inc",Health Care,NERV
+386,Newspapers/Magazines,NASDAQ,$7.99B,News Corporation,Consumer Services,NWSA
+387,Biotechnology: Electromedical & Electrotherapeutic Apparatus,NASDAQ,$1.54B,"NxStage Medical, Inc.",Health Care,NXTM
+388,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,$2.47B,"Juno Therapeutics, Inc.",Health Care,JUNO
+389,Real Estate,NYSE,$643.63M,"Armada Hoffler Properties, Inc.",Finance,AHH
+390,Apparel,NASDAQ,$311.29M,"Vera Bradley, Inc.",Consumer Non-Durables,VRA
+391,Natural Gas Distribution,NYSE,$1.59B,"Western Refining Logistics, LP",Energy,WNRL
+392,Savings Institutions,NASDAQ,$99.4M,MSB Financial Corp.,Finance,MSBF
+393,EDP Services,NASDAQ,$11.28M,"Net Element, Inc.",Technology,NETE
+394,Multi-Sector Companies,NASDAQ,$51.65M,"Xcel Brands, Inc",Miscellaneous,XELB
+395,Specialty Foods,NASDAQ,$696.39M,"John B. Sanfilippo & Son, Inc.",Consumer Non-Durables,JBSS
+396,Hospital/Nursing Management,NYSE,$119.09M,Quorum Health Corporation,Health Care,QHC
+397,Computer Software: Prepackaged Software,NASDAQ,$10.76M,CounterPath Corporation,Technology,CPAH
+398,Investment Managers,NASDAQ,$2.41B,"Financial Engines, Inc.",Finance,FNGN
+399,Recreational Products/Toys,NASDAQ,$440.37M,Johnson Outdoors Inc.,Consumer Non-Durables,JOUT
+400,EDP Services,NASDAQ,$3.06B,YY Inc.,Technology,YY
+401,Investment Bankers/Brokers/Service,NYSE,$280.36M,"GAIN Capital Holdings, Inc.",Finance,GCAP
+402,Real Estate Investment Trusts,NYSE,$2.92B,"EastGroup Properties, Inc.",Consumer Services,EGP
+403,Hotels/Resorts,NASDAQ,$59.43M,"Peak Resorts, Inc.",Consumer Services,SKIS
+404,Auto Parts:O.E.M.,NASDAQ,$506.02M,"Motorcar Parts of America, Inc.",Capital Goods,MPAA
+405,Semiconductors,NASDAQ,$3.99B,"Cirrus Logic, Inc.",Technology,CRUS
+406,Medical Specialities,NYSE,$1.93B,"Owens & Minor, Inc.",Health Care,OMI
+407,Major Banks,NYSE,$1.89B,Cadence Bancorporation,Finance,CADE
+408,Railroads,NYSE,$3.68B,Guangshen Railway Company Limited,Transportation,GSH
+409,Consumer Electronics/Appliances,NASDAQ,$51.2M,LRAD Corporation,Consumer Non-Durables,LRAD
+410,Professional Services,NASDAQ,$1.56B,The RMR Group Inc.,Consumer Services,RMR
+411,Steel/Iron Ore,NYSE,$18.32B,Tenaris S.A.,Basic Industries,TS
+412,Other Consumer Services,NYSE,$449.65M,"Carriage Services, Inc.",Consumer Services,CSV
+413,Restaurants,NASDAQ,$69.74M,"Bravo Brio Restaurant Group, Inc.",Consumer Services,BBRG
+414,Wholesale Distributors,NYSE,$99.14M,BlueLinx Holdings Inc.,Capital Goods,BXC
+415,Precious Metals,NYSE,$12.86B,Franco-Nevada Corporation,Basic Industries,FNV
+416,Property-Casualty Insurers,NASDAQ,$1.06B,"Safety Insurance Group, Inc.",Finance,SAFT
+417,Biotechnology: Laboratory Analytical Instruments,NASDAQ,$316.2M,"Pacific Biosciences of California, Inc.",Capital Goods,PACB
+418,Major Banks,NASDAQ,$1.64B,NBT Bancorp Inc.,Finance,NBTB
+419,RETAIL: Building Materials,NYSE,$67.37B,"Lowe's Companies, Inc.",Consumer Services,LOW
+420,Diversified Electronic Products,NASDAQ,$6.08M,Euro Tech Holdings Company Limited,Consumer Durables,CLWT
+421,Real Estate Investment Trusts,NYSE,$209.48M,RAIT Financial Trust,Consumer Services,RAS
+422,Restaurants,NASDAQ,$2.54B,The Cheesecake Factory Incorporated,Consumer Services,CAKE
+423,Homebuilding,NYSE,$1.77B,"M.D.C. Holdings, Inc.",Capital Goods,MDC
+424,Real Estate Investment Trusts,NYSE,$238.7M,"Jernigan Capital, Inc.",Consumer Services,JCAP
+425,Real Estate Investment Trusts,NYSE,$703.42M,NorthStar Realty Europe Corp.,Consumer Services,NRE
+426,Major Chemicals,NASDAQ,$591.49M,Green Plains Partners LP,Basic Industries,GPP
+427,EDP Services,NASDAQ,$13.37M,Sphere 3D Corp.,Technology,ANY
+428,Semiconductors,NASDAQ,$14.15M,"MoSys, Inc.",Technology,MOSY
+429,Meat/Poultry/Fish,NASDAQ,$5.84B,Pilgrim's Pride Corporation,Consumer Non-Durables,PPC
+430,Savings Institutions,NYSE,$2.06B,Astoria Financial Corporation,Finance,AF
+431,Electrical Products,NYSE,$704.65M,CTS Corporation,Technology,CTS
+432,Real Estate Investment Trusts,NASDAQ,$38.25M,"Global Self Storage, Inc.",Consumer Services,SELF
+433,Specialty Chemicals,NASDAQ,$19.78M,Cyanotech Corporation,Consumer Durables,CYAN
+434,Electrical Products,NYSE,$1.69B,"Celestica, Inc.",Technology,CLS
+435,Oil & Gas Production,NYSE,$222.61M,Seadrill Limited,Energy,SDRL
+436,Computer Communications Equipment,NASDAQ,$2.3B,"Electronics for Imaging, Inc.",Technology,EFII
+437,Homebuilding,NYSE,$1.38B,IRSA Inversiones Y Representaciones S.A.,Consumer Services,IRS
+438,Semiconductors,NASDAQ,$42.87M,"SuperCom, Ltd.",Technology,SPCB
+439,Other Consumer Services,NYSE,$1.1B,"Chegg, Inc.",Consumer Services,CHGG
+440,Telecommunications Equipment,NYSE,$8.63B,Mobile TeleSystems OJSC,Public Utilities,MBT
+441,Oil & Gas Production,NASDAQ,$6.92M,Marine Petroleum Trust,Energy,MARPS
+442,Property-Casualty Insurers,NASDAQ,$395.71M,"Donegal Group, Inc.",Finance,DGICB
+443,Major Banks,NASDAQ,$2.13B,"First Interstate BancSystem, Inc.",Finance,FIBK
+444,Specialty Chemicals,NASDAQ,$854.42M,"Innophos Holdings, Inc.",Consumer Durables,IPHS
+445,Property-Casualty Insurers,NYSE,$1.37B,Employers Holdings Inc,Finance,EIG
+446,Real Estate Investment Trusts,NYSE,$9.89B,Extra Space Storage Inc,Consumer Services,EXR
+447,Integrated oil Companies,NYSE,$1.66B,"Delek US Holdings, Inc.",Energy,DK
+448,Environmental Services,NASDAQ,$1.11B,"US Ecology, Inc.",Public Utilities,ECOL
+449,Clothing/Shoe/Accessory Stores,NYSE,$1.2B,"Chico's FAS, Inc.",Consumer Services,CHS
+450,Oil & Gas Production,NYSE,$592.54M,Baytex Energy Corp,Energy,BTE
+451,Military/Government/Technical,NASDAQ,$52.6M,"Ecology and Environment, Inc.",Consumer Services,EEI
+452,Building Products,NYSE,$1.47B,AZZ Inc.,Consumer Durables,AZZ
+453,Major Pharmaceuticals,NASDAQ,$208.46M,"Stemline Therapeutics, Inc.",Health Care,STML
+454,Medical/Dental Instruments,NASDAQ,$445.86M,"Tactile Systems Technology, Inc.",Health Care,TCMD
+455,Industrial Machinery/Components,NASDAQ,$89.69M,"Sevcon, Inc.",Energy,SEV
+456,Movies/Entertainment,NASDAQ,$14.73M,"RLJ Entertainment, Inc.",Consumer Services,RLJE
+457,Real Estate Investment Trusts,NYSE,$5.04B,DCT Industrial Trust Inc,Consumer Services,DCT
+458,Industrial Machinery/Components,NASDAQ,$1.25B,Altra Industrial Motion Corp.,Capital Goods,AIMC
+459,Natural Gas Distribution,NYSE,$3.77B,"TC PipeLines, LP",Public Utilities,TCP
+460,Computer Communications Equipment,NASDAQ,$159.61M,Allot Communications Ltd.,Technology,ALLT
+461,Investment Managers,NYSE,$1.51B,Noah Holdings Ltd.,Finance,NOAH
+462,Real Estate Investment Trusts,NYSE,$446.72M,"One Liberty Properties, Inc.",Consumer Services,OLP
+463,Real Estate Investment Trusts,NYSE,$2.47B,"Stag Industrial, Inc.",Consumer Services,STAG
+464,Real Estate Investment Trusts,NYSE,$990.02M,National Storage Affiliates Trust,Consumer Services,NSA
+465,Apparel,NASDAQ,$288.6M,Perry Ellis International Inc.,Consumer Non-Durables,PERY
+466,Food Distributors,NASDAQ,$399.01M,Primo Water Corporation,Consumer Non-Durables,PRMW
+467,Natural Gas Distribution,NYSE,$17.75B,"Energy Transfer Equity, L.P.",Public Utilities,ETE
+468,Coal Mining,NYSE,$3.33B,CONSOL Energy Inc.,Energy,CNX
+469,Major Pharmaceuticals,NASDAQ,$13.78M,XTL Biopharmaceuticals Ltd.,Health Care,XTLB
+470,Water Supply,NASDAQ,$299.37M,"Cadiz, Inc.",Public Utilities,CDZI
+471,Investment Bankers/Brokers/Service,NYSE,$607.83M,"Greenhill & Co., Inc.",Finance,GHL
+472,Major Pharmaceuticals,NASDAQ,$42.49M,"Orexigen Therapeutics, Inc.",Health Care,OREX
+473,Major Chemicals,NASDAQ,$126.08M,Hydrogenics Corporation,Basic Industries,HYGS
+474,Department/Specialty Retail Stores,NYSE,$6.98B,Macy's Inc,Consumer Services,M
+475,Precious Metals,NYSE,$2.35B,Iamgold Corporation,Basic Industries,IAG
+476,Clothing/Shoe/Accessory Stores,NYSE,$458.45M,Cato Corporation (The),Consumer Services,CATO
+477,Movies/Entertainment,NASDAQ,$14.73M,"RLJ Entertainment, Inc.",Consumer Services,RLJE
+478,Electric Utilities: Central,NYSE,$26.98B,PPL Corporation,Public Utilities,PPL
+479,Major Pharmaceuticals,NASDAQ,$103.1B,TiGenix,Health Care,TIG
+480,Precious Metals,NYSE,$1.77B,Cliffs Natural Resources Inc.,Basic Industries,CLF
+481,Food Distributors,NYSE,$29.1B,Sysco Corporation,Consumer Non-Durables,SYY
+482,Catalog/Specialty Distribution,NYSE,$6.96B,Vipshop Holdings Limited,Consumer Services,VIPS
+483,Major Banks,NYSE,$3.82B,Associated Banc-Corp,Finance,ASB
+484,Major Banks,NASDAQ,$386.51M,"Equity Bancshares, Inc.",Finance,EQBK
+485,Computer Communications Equipment,NASDAQ,$8.36B,"F5 Networks, Inc.",Technology,FFIV
+486,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,$12.31M,Genetic Technologies Ltd,Health Care,GENE
+487,Television Services,NASDAQ,$91.02B,"Charter Communications, Inc.",Consumer Services,CHTR
+488,Clothing/Shoe/Accessory Stores,NYSE,$1.2B,"Chico's FAS, Inc.",Consumer Services,CHS
+489,Major Chemicals,NYSE,$4.89B,Olin Corporation,Basic Industries,OLN
+490,Commercial Banks,NASDAQ,$5.27M,iPath US Treasury 10-year Bull ETN,Finance,DTYL
+491,Hotels/Resorts,NYSE,$21.7B,Hilton Worldwide Holdings Inc.,Consumer Services,HLT
+492,Biotechnology: Commercial Physical & Biological Resarch,NASDAQ,$672.9M,National Research Corporation,Health Care,NRCIA
+493,Commercial Banks,NASDAQ,$44.61M,iPath US Treasury 10-year Bear ETN,Finance,DTYS
+494,Services-Misc. Amusement & Recreation,NASDAQ,$1.62B,International Speedway Corporation,Consumer Services,ISCA
+495,Other Consumer Services,NYSE,$11.06B,"Gartner, Inc.",Consumer Services,IT
+496,Major Chemicals,NASDAQ,$855.12M,"A. Schulman, Inc.",Basic Industries,SHLM
+497,Major Pharmaceuticals,NASDAQ,$835.65M,"BeyondSpring, Inc.",Health Care,BYSI
+498,EDP Services,NYSE,$162.87M,Leaf Group Ltd.,Technology,LFGR
+499,Telecommunications Equipment,NASDAQ,$301.17M,"Hawaiian Telcom Holdco, Inc.",Consumer Services,HCOM
+500,Electric Utilities: Central,NYSE,$51.25B,Southern Company (The),Public Utilities,SO
+501,Banks,NASDAQ,$175.65M,"ESSA Bancorp, Inc.",Finance,ESSA
+502,Semiconductors,NASDAQ,$95.47M,QuickLogic Corporation,Technology,QUIK
+503,Semiconductors,NASDAQ,$79.41B,Texas Instruments Incorporated,Technology,TXN
+504,Major Pharmaceuticals,NASDAQ,$48.88B,"Regeneron Pharmaceuticals, Inc.",Health Care,REGN
+505,Investment Bankers/Brokers/Service,NASDAQ,$707.86M,INTL FCStone Inc.,Finance,INTL
+506,Commercial Banks,NASDAQ,$3.25M,iPath US Treasury Steepener ETN,Finance,STPP
+507,Marine Transportation,NYSE,$475.29M,Teekay Corporation,Transportation,TK
+508,Shoe Manufacturing,NASDAQ,$537.11M,"Crocs, Inc.",Consumer Non-Durables,CROX
+509,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,$374.11M,"Lion Biotechnologies, Inc.",Health Care,LBIO
+510,Industrial Machinery/Components,NASDAQ,$5.5B,Zebra Technologies Corporation,Technology,ZBRA
+511,Telecommunications Equipment,NASDAQ,$84.95M,UTStarcom Holdings Corp,Consumer Durables,UTSI
+512,Home Furnishings,NASDAQ,$5.09B,Bed Bath & Beyond Inc.,Consumer Services,BBBY
+513,Major Pharmaceuticals,NASDAQ,$206.13M,"Ardelyx, Inc.",Health Care,ARDX
+514,Major Banks,NYSE,$60.28B,UBS AG,Finance,UBS
+515,Major Pharmaceuticals,NASDAQ,$420.22M,Geron Corporation,Health Care,GERN
+516,Industrial Machinery/Components,NASDAQ,$207.39M,Geospace Technologies Corporation,Capital Goods,GEOS
+517,Oil & Gas Production,NYSE,$3.7B,"Southwest Gas Holdings, Inc.",Public Utilities,SWX
+518,Professional Services,NYSE,$1.73B,AMN Healthcare Services Inc,Technology,AMN
+519,Biotechnology: In Vitro & In Vivo Diagnostic Substances,NASDAQ,$562.75M,"Lantheus Holdings, Inc.",Health Care,LNTH
+520,Accident &Health Insurance,NYSE,$18.84B,Principal Financial Group Inc,Finance,PFG
+521,Oil Refining/Marketing,NYSE,$224.84M,Aegean Marine Petroleum Network Inc.,Energy,ANW
+522,Industrial Machinery/Components,NYSE,$3.27B,Kennametal Inc.,Capital Goods,KMT
+523,Electrical Products,NASDAQ,$471M,Control4 Corporation,Capital Goods,CTRL
+524,Finance: Consumer Services,NASDAQ,$648.9M,World Acceptance Corporation,Finance,WRLD
+525,Semiconductors,NASDAQ,$316.82M,"SMART Global Holdings, Inc.",Technology,SGH
+526,Hospital/Nursing Management,NYSE,$12.88B,DaVita Inc.,Health Care,DVA
+527,Trucking Freight/Courier Services,NASDAQ,$905.46M,"Marten Transport, Ltd.",Transportation,MRTN
+528,Oil & Gas Production,NASDAQ,$267.73M,"Lilis Energy, Inc.",Energy,LLEX
+529,Apparel,NASDAQ,$94.54M,Cherokee Inc.,Consumer Non-Durables,CHKE
+530,Consumer Electronics/Appliances,NASDAQ,$1.13B,SodaStream International Ltd.,Consumer Durables,SODA
+531,Industrial Machinery/Components,NYSE,$7.8B,"Spectrum Brands Holdings, Inc.",Miscellaneous,SPB           
+532,Major Banks,NASDAQ,$895.77M,"Meridian Bancorp, Inc.",Finance,EBSB
+533,Medical/Dental Instruments,NASDAQ,$92.99M,iRadimed Corporation,Health Care,IRMD
+534,Major Pharmaceuticals,NASDAQ,$2.61B,"Ironwood Pharmaceuticals, Inc.",Health Care,IRWD
+535,Major Pharmaceuticals,NYSE,$191.21B,Novartis AG,Health Care,NVS
+536,Banks,NASDAQ,$165.3M,"Prudential Bancorp, Inc.",Finance,PBIP
+537,Computer Manufacturing,NYSE,$3.66B,Teradata Corporation,Technology,TDC
+538,Electrical Products,NASDAQ,$312.96M,Bel Fuse Inc.,Capital Goods,BELFB
+539,Major Banks,NASDAQ,$234.26M,"First Community Financial Partners, Inc.",Finance,FCFP
+540,Major Pharmaceuticals,NASDAQ,$150.43M,"Albireo Pharma, Inc.",Health Care,ALBO
+541,Major Chemicals,NASDAQ,$29.17M,"TerraVia Holdings, Inc.",Basic Industries,TVIA
+542,Other Consumer Services,NYSE,$449.65M,"Carriage Services, Inc.",Consumer Services,CSV
+543,Medical Specialities,NYSE,$151.17M,"AAC Holdings, Inc.",Health Care,AAC
+544,Major Banks,NASDAQ,$741.31M,"German American Bancorp, Inc.",Finance,GABC
+545,Telecommunications Equipment,NASDAQ,$21.96M,"XG Technology, Inc",Consumer Durables,XGTI
+546,Major Banks,NYSE,$3.18B,Sterling Bancorp,Finance,STL
+547,Industrial Machinery/Components,NASDAQ,$1.15B,"Impinj, Inc.",Capital Goods,PI
+548,Major Chemicals,NYSE,$295.41M,Lsb Industries Inc.,Basic Industries,LXU
+549,Specialty Chemicals,NYSE,$393.18M,OMNOVA Solutions Inc.,Basic Industries,OMN
+550,Real Estate Investment Trusts,NYSE,$1.68B,"Monogram Residential Trust, Inc.",Consumer Services,MORE          
+551,Major Pharmaceuticals,NASDAQ,$25.45M,"Ocera Therapeutics, Inc.",Health Care,OCRX
+552,Major Chemicals,NYSE,$513.58M,"Flotek Industries, Inc.",Basic Industries,FTK
+553,Telecommunications Equipment,NYSE,$1.4B,Fabrinet,Public Utilities,FN
+554,Real Estate,NYSE,$968.03M,"RE/MAX Holdings, Inc.",Finance,RMAX
+555,Major Pharmaceuticals,NASDAQ,$760.16M,"Amphastar Pharmaceuticals, Inc.",Health Care,AMPH
+556,EDP Services,NASDAQ,$131.24M,Travelzoo,Technology,TZOO
+557,Oil & Gas Production,NYSE,$7.13B,Antero Resources Corporation,Energy,AR
+558,Professional Services,NYSE,$13.16B,"CGI Group, Inc.",Consumer Services,GIB
+559,Hotels/Resorts,NYSE,$3.65B,"Sunstone Hotel Investors, Inc.",Consumer Services,SHO
+560,Computer Software: Prepackaged Software,NYSE,$6.3B,"Tyler Technologies, Inc.",Technology,TYL
+561,Industrial Machinery/Components,NYSE,$5.35B,AGCO Corporation,Capital Goods,AGCO
+562,Other Consumer Services,NYSE,$758.66M,"Donnelley Financial Solutions, Inc.",Consumer Services,DFIN
+563,Metal Fabrications,NYSE,$4.72B,Crane Company,Capital Goods,CR
+564,Telecommunications Equipment,NYSE,$3.23B,Belden Inc,Basic Industries,BDC
+565,Telecommunications Equipment,NYSE,$8.63B,Mobile TeleSystems OJSC,Public Utilities,MBT
+566,Industrial Machinery/Components,NYSE,$4.72B,"BWX Technologies, Inc.",Energy,BWXT
+567,Business Services,NASDAQ,$73.48M,Pacific Special Acquisition Corp.,Finance,PAAC
+568,Computer Software: Prepackaged Software,NASDAQ,$1.61B,"Imperva, Inc.",Technology,IMPV
+569,Electrical Products,NASDAQ,$6.89M,"Micronet Enertec Technologies, Inc.",Capital Goods,MICT
+570,Biotechnology: Electromedical & Electrotherapeutic Apparatus,NASDAQ,$346.82M,Novadaq Technologies Inc,Health Care,NVDQ
+571,Farming/Seeds/Milling,NASDAQ,$1.81B,"Cal-Maine Foods, Inc.",Consumer Non-Durables,CALM
+572,Building operators,NASDAQ,$60.18M,The Intergroup Corporation,Consumer Services,INTG
+573,Oil & Gas Production,NYSE,$2.02B,Callon Petroleum Company,Energy,CPE
+574,Food Chains,NYSE,$517.09M,"GNC Holdings, Inc.",Consumer Non-Durables,GNC
+575,Oil & Gas Production,NYSE,$18.63B,Sasol Ltd.,Energy,SSL
+576,Containers/Packaging,NYSE,$3.72B,"Owens-Illinois, Inc.",Consumer Durables,OI
+577,Real Estate Investment Trusts,NYSE,$3.71B,Rayonier Inc.,Consumer Services,RYN
+578,Major Banks,NASDAQ,$2B,"United Community Banks, Inc.",Finance,UCBI
+579,Specialty Foods,NASDAQ,$130.25M,Bridgford Foods Corporation,Consumer Non-Durables,BRID
+580,Real Estate Investment Trusts,NYSE,$515.96M,Arbor Realty Trust,Consumer Services,ABR
+581,Savings Institutions,NASDAQ,$220.8M,Northrim BanCorp Inc,Finance,NRIM
+582,Miscellaneous manufacturing industries,NYSE,$290.7M,Oil-Dri Corporation Of America,Consumer Durables,ODC
+583,Integrated oil Companies,NYSE,$276.48M,Trecora Resources,Energy,TREC
+584,Major Pharmaceuticals,NASDAQ,$614.08M,"Cytokinetics, Incorporated",Health Care,CYTK
+585,Marine Transportation,NYSE,$8.56B,"Huntington Ingalls Industries, Inc.",Capital Goods,HII
+586,Major Pharmaceuticals,NASDAQ,$13.79M,"Apricus Biosciences, Inc.",Health Care,APRI
+587,Industrial Machinery/Components,NYSE,$27.14B,Cummins Inc.,Energy,CMI
+588,Engineering & Construction,NYSE,$1.55B,Chicago Bridge & Iron Company N.V.,Basic Industries,CBI
+589,Major Banks,NASDAQ,$629.54M,"QCR Holdings, Inc.",Finance,QCRH
+590,Homebuilding,NASDAQ,$1.18B,"Cavco Industries, Inc.",Basic Industries,CVCO
+591,Real Estate Investment Trusts,NASDAQ,$5.04B,Hospitality Properties Trust,Consumer Services,HPT
+592,Oil & Gas Production,NASDAQ,$46.06M,Legacy Reserves LP,Energy,LGCYO
+593,Package Goods/Cosmetics,NYSE,$38.95B,Ecolab Inc.,Basic Industries,ECL
+594,Department/Specialty Retail Stores,NYSE,$2.12B,"Big Lots, Inc.",Consumer Services,BIG
+595,Major Banks,NASDAQ,$748.78M,TrustCo Bank Corp NY,Finance,TRST
+596,Biotechnology: Electromedical & Electrotherapeutic Apparatus,NASDAQ,$1.54B,"NxStage Medical, Inc.",Health Care,NXTM
+597,Electrical Products,NASDAQ,$844.88M,Analogic Corporation,Capital Goods,ALOG
+598,Savings Institutions,NASDAQ,$77.99M,"HMN Financial, Inc.",Finance,HMNF
+599,Real Estate Investment Trusts,NYSE,$3.31B,"CoreCivic, Inc.",Consumer Services,CXW
+600,Savings Institutions,NASDAQ,$49.8M,"Hamilton Bancorp, Inc.",Finance,HBK
+601,Biotechnology: Electromedical & Electrotherapeutic Apparatus,NYSE,$120.57B,Medtronic plc,Health Care,MDT
+602,Metal Fabrications,NYSE,$648.58M,"Newpark Resources, Inc.",Energy,NR
+603,Major Pharmaceuticals,NASDAQ,$73.43M,"KalVista Pharmaceuticals, Inc.",Health Care,KALV
+604,Catalog/Specialty Distribution,NASDAQ,$472.1B,"Amazon.com, Inc.",Consumer Services,AMZN
+605,Semiconductors,NASDAQ,$9.12B,"Qorvo, Inc.",Technology,QRVO
+606,Electrical Products,NASDAQ,$1.84B,"TTM Technologies, Inc.",Technology,TTMI
+607,Business Services,NASDAQ,$201.51M,"Liquidity Services, Inc.",Miscellaneous,LQDT
+608,Natural Gas Distribution,NYSE,$807.79M,PBF Logistics LP,Energy,PBFX
+609,Real Estate Investment Trusts,NYSE,$3.52B,Corporate Office Properties Trust,Consumer Services,OFC
+610,Major Banks,NASDAQ,$60.41M,HomeTown Bankshares Corporation,Finance,HMTA
+611,Shoe Manufacturing,NASDAQ,$2.29B,"Steven Madden, Ltd.",Consumer Non-Durables,SHOO
+612,Electric Utilities: Central,NYSE,$4.61B,Pampa Energia S.A.,Public Utilities,PAM
+613,Environmental Services,NASDAQ,$1.11B,"US Ecology, Inc.",Public Utilities,ECOL
+614,Coal Mining,NYSE,$2.28B,Peabody Energy Corporation,Energy,BTU
+615,Commercial Banks,NYSE,$16.85B,Credicorp Ltd.,Finance,BAP
+616,Oil & Gas Production,NYSE,$71.11M,SandRidge Mississippian Trust II,Energy,SDR
+617,Semiconductors,NASDAQ,$3.99B,"Cirrus Logic, Inc.",Technology,CRUS
+618,Specialty Chemicals,NASDAQ,$153.95M,ChromaDex Corporation,Consumer Durables,CDXC
+619,Computer Software: Prepackaged Software,NASDAQ,$326.53M,"American Software, Inc.",Technology,AMSWA
+620,Oil & Gas Production,NYSE,$660.53M,Halcon Resources Corporation,Energy,HK
+621,Trucking Freight/Courier Services,NYSE,$2.86B,"Knight Transportation, Inc.",Transportation,KNX
+622,Oil & Gas Production,NASDAQ,$582.59M,Penn Virginia Corporation,Energy,PVAC
+623,Electrical Products,NASDAQ,$2.83B,Sanmina Corporation,Technology,SANM
+624,Major Banks,NASDAQ,$474.65M,"Southwest Bancorp, Inc.",Finance,OKSB
+625,RETAIL: Building Materials,NYSE,$3.79B,"Floor & Decor Holdings, Inc.",Consumer Services,FND
+626,Major Banks,NASDAQ,$100.76M,"HopFed Bancorp, Inc.",Finance,HFBC
+627,Medical Specialities,NASDAQ,$23.56M,"CareDx, Inc.",Health Care,CDNA
+628,Apparel,NYSE,$22.56B,V.F. Corporation,Consumer Non-Durables,VFC
+629,Diversified Commercial Services,NYSE,$7.77B,Allegion plc,Consumer Services,ALLE
+630,Publishing,NYSE,$742.65M,"LSC Communications, Inc.",Miscellaneous,LKSD
+631,Oil Refining/Marketing,NYSE,$287.08M,Arc Logistic Partners LP,Energy,ARCX
+632,Home Furnishings,NYSE,$1.32B,La-Z-Boy Incorporated,Consumer Durables,LZB
+633,Books,NASDAQ,$1.63B,Houghton Mifflin Harcourt Company,Consumer Services,HMHC
+634,Television Services,NYSE,$4.14B,"Cable One, Inc.",Consumer Services,CABO
+635,Newspapers/Magazines,NYSE,$1B,TEGNA Inc.,Consumer Services,GCI
+636,Industrial Machinery/Components,NASDAQ,$16.99M,"Image Sensing Systems, Inc.",Capital Goods,ISNS
+637,Biotechnology: Laboratory Analytical Instruments,NASDAQ,$72.81M,pSivida Corp.,Capital Goods,PSDV
+638,Electric Utilities: Central,NYSE,$24.6B,Korea Electric Power Corporation,Public Utilities,KEP
+639,Life Insurance,NYSE,$57.58B,"MetLife, Inc.",Finance,MET
+640,Real Estate,NYSE,$61.03M,"Innovative Industrial Properties, Inc.",Finance,IIPR
+641,Real Estate Investment Trusts,NYSE,$5.33B,"Highwoods Properties, Inc.",Consumer Services,HIW
+642,Restaurants,NASDAQ,$85.01M,Ark Restaurants Corp.,Consumer Services,ARKR
+643,Major Pharmaceuticals,NASDAQ,$103.1B,TiGenix,Health Care,TIG
+644,Building operators,NASDAQ,$1.61B,IRSA Propiedades Comerciales S.A.,Consumer Services,IRCP
+645,Major Chemicals,NYSE,$644.87M,FutureFuel Corp.,Basic Industries,FF
+646,Railroads,NASDAQ,$212.14M,"Freightcar America, Inc.",Capital Goods,RAIL
+647,Property-Casualty Insurers,NYSE,$4.21B,"Validus Holdings, Ltd.",Finance,VR
+648,Telecommunications Equipment,NASDAQ,$1.85B,"Cogent Communications Holdings, Inc.",Consumer Services,CCOI
+649,Homebuilding,NASDAQ,$32.91M,Hovnanian Enterprises Inc,Capital Goods,HOVNP
+650,Major Pharmaceuticals,NASDAQ,$34.1M,"Chiasma, Inc.",Health Care,CHMA
+651,Savings Institutions,NASDAQ,$231.87M,"Provident Bancorp, Inc.",Finance,PVBC
+652,Major Pharmaceuticals,NASDAQ,$150.43M,"Albireo Pharma, Inc.",Health Care,ALBO
+653,Computer Software: Prepackaged Software,NASDAQ,$34.26B,Electronic Arts Inc.,Technology,EA
+654,Military/Government/Technical,NYSE,$5.08B,AECOM,Consumer Services,ACM
+655,Accident &Health Insurance,NYSE,$5.72B,"Assurant, Inc.",Finance,AIZ
+656,Broadcasting,NASDAQ,$14.07M,Cumulus Media Inc.,Consumer Services,CMLS
+657,Commercial Banks,NASDAQ,$1.25M,iPath US Treasury 5-year Bear ETN,Finance,DFVS
+658,"Computer Software: Programming, Data Processing",NASDAQ,$788.51M,GDS Holdings Limited,Technology,GDS
+659,Telecommunications Equipment,NYSE,$763.42M,"Vocera Communications, Inc.",Consumer Durables,VCRA
+660,Restaurants,NASDAQ,$355.74M,"Del Frisco's Restaurant Group, Inc.",Consumer Services,DFRG
+661,Computer Manufacturing,NYSE,$145.98B,International Business Machines Corporation,Technology,IBM
+662,Investment Bankers/Brokers/Service,NASDAQ,$3.74B,LPL Financial Holdings Inc.,Finance,LPLA
+663,Telecommunications Equipment,NASDAQ,$57.31M,"Remark Holdings, Inc.",Consumer Services,MARK
+664,Major Pharmaceuticals,NASDAQ,$165.72M,Verona Pharma plc,Health Care,VRNA
+665,Farming/Seeds/Milling,NASDAQ,$799.91M,"SunOpta, Inc.",Consumer Services,STKL
+666,Business Services,NASDAQ,$414.38M,Capitol Acquisition Corp. III,Finance,CLAC
+667,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,$9.14M,Repros Therapeutics Inc.,Health Care,RPRX
+668,Precious Metals,NYSE,$1.03B,Dominion Diamond Corporation,Basic Industries,DDC
+669,Industrial Machinery/Components,NASDAQ,$1.59B,Orbotech Ltd.,Capital Goods,ORBK
+670,Food Distributors,NASDAQ,$1.79B,"United Natural Foods, Inc.",Consumer Non-Durables,UNFI
+671,Major Pharmaceuticals,NASDAQ,$177.84M,"Protagonist Therapeutics, Inc.",Health Care,PTGX
+672,Computer Software: Prepackaged Software,NASDAQ,$23.11B,"Autodesk, Inc.",Technology,ADSK
+673,Major Banks,NASDAQ,$8.73B,Zions Bancorporation,Finance,ZION
+674,Real Estate Investment Trusts,NASDAQ,$121.9M,"Condor Hospitality Trust, Inc.",Consumer Services,CDOR
+675,Natural Gas Distribution,NYSE,$1.17B,Cone Midstream Partners LP,Public Utilities,CNNX
+676,Medical Specialities,NYSE,$175.03B,UnitedHealth Group Incorporated,Health Care,UNH
+677,Finance: Consumer Services,NYSE,$23.39B,Moody's Corporation,Finance,MCO
+678,Major Pharmaceuticals,NASDAQ,$14.65M,"Reliv' International, Inc.",Health Care,RELV
+679,Package Goods/Cosmetics,NYSE,$1.17B,"Revlon, Inc.",Consumer Non-Durables,REV
+680,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,$532.37M,"NantKwest, Inc.",Health Care,NK
+681,Beverages (Production/Distribution),NYSE,$17.14B,"Dr Pepper Snapple Group, Inc",Consumer Non-Durables,DPS
+682,Semiconductors,NASDAQ,$2.52B,"Amkor Technology, Inc.",Technology,AMKR
+683,Professional Services,NYSE,$2.87B,"On Assignment, Inc.",Technology,ASGN
+684,Oil & Gas Production,NYSE,$158.42M,Pioneer Energy Services Corp.,Energy,PES
+685,Major Pharmaceuticals,NASDAQ,$469.81M,Progenics Pharmaceuticals Inc.,Health Care,PGNX
+686,Consumer Specialties,NASDAQ,$1.59B,Central Garden & Pet Company,Consumer Durables,CENT
+687,Department/Specialty Retail Stores,NASDAQ,$2.5B,"Ollie's Bargain Outlet Holdings, Inc.",Consumer Services,OLLI
+688,Oil & Gas Production,NYSE,$661.71M,Eclipse Resources Corporation,Energy,ECR
+689,Major Pharmaceuticals,NASDAQ,$50.6M,Inotek Pharmaceuticals Corporation,Health Care,ITEK
+690,Oil & Gas Production,NYSE,$608.38M,"Earthstone Energy, Inc.",Energy,ESTE
+691,Savings Institutions,NASDAQ,$836.36M,"Meta Financial Group, Inc.",Finance,CASH
+692,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,$189.19M,Compugen Ltd.,Health Care,CGEN
+693,Metal Fabrications,NASDAQ,$186.89M,Tesco Corporation,Energy,TESO
+694,Industrial Machinery/Components,NYSE,$1.64B,"SPX FLOW, Inc.",Technology,FLOW
+695,Hotels/Resorts,NASDAQ,$1.83B,Caesars Entertainment Corporation,Consumer Services,CZR
+696,Coal Mining,NYSE,$234.92M,Cloud Peak Energy Inc,Energy,CLD
+697,Auto Parts:O.E.M.,NYSE,$2.93B,Visteon Corporation,Capital Goods,VC
+698,Real Estate Investment Trusts,NYSE,$5.04B,DCT Industrial Trust Inc,Consumer Services,DCT
+699,Semiconductors,NASDAQ,$47.58M,"Intermolecular, Inc.",Technology,IMI
+700,Restaurants,NASDAQ,$210.02M,"RCI Hospitality Holdings, Inc.",Consumer Services,RICK
+701,Medical/Dental Instruments,NASDAQ,$31.83M,Cytori Therapeutics Inc,Health Care,CYTX
+702,Steel/Iron Ore,NASDAQ,$605.76M,"Insteel Industries, Inc.",Capital Goods,IIIN
+703,Metal Fabrications,NYSE,$4.72B,Crane Company,Capital Goods,CR
+704,Steel/Iron Ore,NASDAQ,$1.1B,"Gibraltar Industries, Inc.",Capital Goods,ROCK
+705,Natural Gas Distribution,NYSE,$2.49B,Rice Midstream Partners LP,Public Utilities,RMP
+706,Real Estate Investment Trusts,NYSE,$229.43M,Clipper Realty Inc.,Consumer Services,CLPR
+707,Savings Institutions,NASDAQ,$79.88M,United Community Bancorp,Finance,UCBA
